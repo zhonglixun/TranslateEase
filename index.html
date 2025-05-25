@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>翻译话题词汇学习</title>
+    <link rel="stylesheet" href="fontawesome-free-6.7.2-web/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- 页头 -->
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">
+          <i class="fas fa-language"></i>
+          <h1>翻译话题词汇</h1>
+        </div>
+        <div class="header-right">
+          <div class="search-container">
+            <input type="text" id="global-search" placeholder="搜索词汇..." />
+            <i class="fas fa-search"></i>
+          </div>
+          <button class="hamburger-menu" id="hamburger-menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <div class="main-container">
+      <!-- 左侧导航栏 -->
+      <nav class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+          <div class="nav-sections" id="nav-sections">
+            <!-- 导航内容将通过JavaScript动态生成 -->
+          </div>
+        </div>
+      </nav>
+
+      <!-- 右侧主内容显示区 -->
+      <main class="content-area">
+        <!-- 模块切换标签 -->
+        <div class="module-tabs">
+          <button class="tab-button active" data-module="vocabulary">
+            <i class="fas fa-book"></i>
+            词汇浏览
+          </button>
+          <button class="tab-button" data-module="flashcard">
+            <i class="fas fa-clone"></i>
+            闪卡记忆
+          </button>
+          <button class="tab-button" data-module="dictation">
+            <i class="fas fa-edit"></i>
+            词汇默写
+          </button>
+        </div>
+
+        <!-- 模块内容区 -->
+        <div class="module-content">
+          <!-- 词汇浏览模块 -->
+          <div class="module vocabulary-module active" id="vocabulary-module">
+            <div class="module-header">
+              <div class="search-controls">
+                <input
+                  type="text"
+                  id="vocab-search"
+                  placeholder="在当前章节搜索词汇..."
+                />
+                <i class="fas fa-search"></i>
+              </div>
+              <button class="global-toggle-btn" id="global-toggle">
+                <i class="fas fa-eye"></i>
+                显示所有英文
+              </button>
+            </div>
+            <div class="vocabulary-list" id="vocabulary-list">
+              <!-- 词汇列表将通过JavaScript动态生成 -->
+            </div>
+          </div>
+
+          <!-- 闪卡记忆模块 -->
+          <div class="module flashcard-module" id="flashcard-module">
+            <div class="mode-controls">
+              <div class="mode-indicator" id="mode-indicator">
+                <i class="fas fa-sort-numeric-down"></i> 顺序模式
+              </div>
+              <button class="mode-toggle-btn" id="mode-toggle">
+                <i class="fas fa-random"></i> 切换随机模式
+              </button>
+            </div>
+            <div class="flashcard-container">
+              <div class="flashcard" id="flashcard">
+                <div class="flashcard-inner">
+                  <div class="flashcard-front">
+                    <div class="card-content" id="card-chinese">
+                      选择一个章节开始学习
+                    </div>
+                  </div>
+                  <div class="flashcard-back">
+                    <div class="card-content" id="card-english">
+                      Select a chapter to start learning
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="flashcard-controls">
+                <button class="nav-btn prev-btn" id="prev-card">
+                  <i class="fas fa-arrow-left"></i>
+                  上一张
+                </button>
+                <div class="knowledge-buttons">
+                  <button class="knowledge-btn know-btn" id="know-btn">
+                    <i class="fas fa-check"></i>
+                    认识
+                  </button>
+                  <button class="knowledge-btn unknown-btn" id="unknown-btn">
+                    <i class="fas fa-times"></i>
+                    不认识
+                  </button>
+                </div>
+                <button class="nav-btn next-btn" id="next-card">
+                  下一张
+                  <i class="fas fa-arrow-right"></i>
+                </button>
+              </div>
+              <div class="progress-indicator" id="progress-indicator">
+                0 / 0
+              </div>
+            </div>
+          </div>
+
+          <!-- 词汇默写模块 -->
+          <div class="module dictation-module" id="dictation-module">
+            <div class="dictation-container">
+              <div class="mode-controls">
+                <div class="mode-indicator" id="dictation-mode-indicator">
+                  <i class="fas fa-sort-numeric-down"></i> 顺序模式
+                </div>
+                <button class="mode-toggle-btn" id="dictation-mode-toggle">
+                  <i class="fas fa-random"></i> 切换随机模式
+                </button>
+              </div>
+              <div class="question-area">
+                <div class="question-text" id="question-text">
+                  选择一个章节开始默写练习
+                </div>
+              </div>
+              <div class="input-container">
+                <input
+                  type="text"
+                  id="answer-input"
+                  placeholder="请输入翻译..."
+                />
+                <button class="submit-btn" id="submit-answer">
+                  <i class="fas fa-check"></i>
+                  提交
+                </button>
+                <button
+                  class="next-btn"
+                  id="next-question"
+                  style="display: none"
+                >
+                  <i class="fas fa-arrow-right"></i>
+                  下一题
+                </button>
+                <button class="show-answer-btn" id="show-answer">
+                  <i class="fas fa-eye"></i>
+                  显示答案
+                </button>
+              </div>
+              <div class="answer-feedback" id="answer-feedback">
+                <!-- 反馈信息将在这里显示 -->
+              </div>
+              <div class="progress-container">
+                <div class="dictation-progress" id="dictation-progress">
+                  0 / 0
+                </div>
+                <button
+                  class="restart-btn"
+                  id="restart-dictation"
+                  style="display: none"
+                >
+                  <i class="fas fa-redo"></i>
+                  重新开始
+                </button>
+              </div>
+              <div class="matching-rules">
+                <button class="rules-toggle" id="rules-toggle">
+                  <i class="fas fa-info-circle"></i>
+                  匹配规则说明
+                </button>
+                <div class="rules-content" id="rules-content">
+                  <h4>智能匹配逻辑：</h4>
+                  <ul>
+                    <li>
+                      <strong>核心逻辑</strong>：标准答案与用户输入逐词匹配
+                    </li>
+                    <li>
+                      <strong>"/"逻辑</strong>：支持选项输入，A或B或A/B都正确
+                    </li>
+                    <li><strong>"()"逻辑</strong>：括号内容可选，不影响匹配</li>
+                    <li><strong>大小写区分</strong>：严格区分大小写</li>
+                    <li>
+                      <strong>"XX"逻辑</strong
+                      >：XX可用任何数字替代（不区分大小写）
+                    </li>
+                    <li>
+                      <strong>空格处理</strong>：忽略首尾空格和多余连续空格
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- 搜索结果覆盖层 -->
+    <div class="search-overlay" id="search-overlay">
+      <div class="search-results" id="search-results">
+        <!-- 搜索结果将在这里显示 -->
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="vocabulary.js"></script>
+    <script src="flashcard.js"></script>
+    <script src="dictation.js"></script>
+  </body>
+</html>

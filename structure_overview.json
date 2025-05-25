@@ -1,0 +1,83 @@
+{
+  "title": "翻译话题词汇",
+  "categories": [
+    {
+      "id": "1",
+      "name": "历史文化类",
+      "subcategories": [
+        {
+          "id": "1.1",
+          "name": "历史朝代",
+          "term_count": 30
+        },
+        {
+          "id": "1.2",
+          "name": "传统节日",
+          "term_count": 36
+        },
+        {
+          "id": "1.3",
+          "name": "饮食文化",
+          "term_count": 72
+        },
+        {
+          "id": "1.4",
+          "name": "社会文明",
+          "term_count": 19
+        },
+        {
+          "id": "1.5",
+          "name": "传统文化",
+          "term_count": 55
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "旅游地理",
+      "subcategories": [
+        {
+          "id": "2.1",
+          "name": "自然地理概况",
+          "term_count": 70
+        },
+        {
+          "id": "2.2",
+          "name": "人文地理概况",
+          "term_count": 69
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "社会发展",
+      "subcategories": [
+        {
+          "id": "3.1",
+          "name": "中国外交",
+          "term_count": 24
+        },
+        {
+          "id": "3.2",
+          "name": "中国经贸",
+          "term_count": 46
+        },
+        {
+          "id": "3.3",
+          "name": "中国科技",
+          "term_count": 26
+        },
+        {
+          "id": "3.4",
+          "name": "中国环保",
+          "term_count": 36
+        },
+        {
+          "id": "3.5",
+          "name": "中国民生",
+          "term_count": 48
+        }
+      ]
+    }
+  ]
+}

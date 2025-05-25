@@ -1,0 +1,2219 @@
+{
+  "title": "翻译话题词汇",
+  "categories": [
+    {
+      "id": "1",
+      "name": "历史文化类",
+      "subcategories": [
+        {
+          "id": "1.1",
+          "name": "历史朝代",
+          "terms": [
+            {
+              "chinese": "自古以来",
+              "english": "since ancient times"
+            },
+            {
+              "chinese": "春秋",
+              "english": "the Spring and Autumn period"
+            },
+            {
+              "chinese": "战国",
+              "english": "the Warring States period"
+            },
+            {
+              "chinese": "建立",
+              "english": "be founded / established in XX (year)"
+            },
+            {
+              "chinese": "灭亡",
+              "english": "end / collapse in XX (year)"
+            },
+            {
+              "chinese": "统治……时间",
+              "english": "rule (China) for XX years"
+            },
+            {
+              "chinese": "政治稳定",
+              "english": "relatively stable political power"
+            },
+            {
+              "chinese": "经济繁荣",
+              "english": "highly developed economy"
+            },
+            {
+              "chinese": "文化昌盛",
+              "english": "flourishing / prosperous culture"
+            },
+            {
+              "chinese": "安居乐业",
+              "english": "live and work in peace and contentment"
+            },
+            {
+              "chinese": "皇帝",
+              "english": "emperor"
+            },
+            {
+              "chinese": "统治者",
+              "english": "ruler"
+            },
+            {
+              "chinese": "首都",
+              "english": "capital"
+            },
+            {
+              "chinese": "大运河",
+              "english": "the Grand Canal"
+            },
+            {
+              "chinese": "历史事件",
+              "english": "historical events"
+            },
+            {
+              "chinese": "鸦片战争",
+              "english": "the Opium War"
+            },
+            {
+              "chinese": "远古时代",
+              "english": "ancient times"
+            },
+            {
+              "chinese": "原始社会",
+              "english": "primitive society"
+            },
+            {
+              "chinese": "华夏祖先",
+              "english": "Chinese ancestors"
+            },
+            {
+              "chinese": "封建社会",
+              "english": "feudal society"
+            },
+            {
+              "chinese": "南京条约",
+              "english": "the Treaty of Nanjing"
+            },
+            {
+              "chinese": "辛亥革命",
+              "english": "the Xinhai Revolution"
+            },
+            {
+              "chinese": "孙中山",
+              "english": "Sun Yat-Sen"
+            },
+            {
+              "chinese": "四大发明",
+              "english": "the Four Great Inventions"
+            },
+            {
+              "chinese": "造纸术",
+              "english": "papermaking"
+            },
+            {
+              "chinese": "指南针",
+              "english": "compass"
+            },
+            {
+              "chinese": "火药",
+              "english": "gunpowder"
+            },
+            {
+              "chinese": "印刷术",
+              "english": "printing"
+            },
+            {
+              "chinese": "科技发达",
+              "english": "advanced science and technology"
+            },
+            {
+              "chinese": "手工艺",
+              "english": "handicrafts"
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "name": "传统节日",
+          "terms": [
+            {
+              "chinese": "中国传统节日",
+              "english": "traditional Chinese festival"
+            },
+            {
+              "chinese": "过节",
+              "english": "celebrate a festival"
+            },
+            {
+              "chinese": "放假",
+              "english": "have a vacation"
+            },
+            {
+              "chinese": "春节",
+              "english": "the Spring Festival"
+            },
+            {
+              "chinese": "元宵节",
+              "english": "the (Spring) Lantern Festival"
+            },
+            {
+              "chinese": "清明节",
+              "english": "the Qingming Festival; Tomb-Sweeping Day"
+            },
+            {
+              "chinese": "端午节",
+              "english": "the Dragon Boat Festival"
+            },
+            {
+              "chinese": "七夕节",
+              "english": "the Qixi Festival; the Double Seventh Festival; the Chinese Valentine’s Day"
+            },
+            {
+              "chinese": "中秋节",
+              "english": "the Mid-Autumn Festival"
+            },
+            {
+              "chinese": "重阳节",
+              "english": "the Double Ninth Festival"
+            },
+            {
+              "chinese": "踏青",
+              "english": "spring outing"
+            },
+            {
+              "chinese": "月饼",
+              "english": "moon cakes"
+            },
+            {
+              "chinese": "追溯到",
+              "english": "date back to"
+            },
+            {
+              "chinese": "源于",
+              "english": "be originated from"
+            },
+            {
+              "chinese": "风俗习惯",
+              "english": "social customs and habits"
+            },
+            {
+              "chinese": "中国民间艺术",
+              "english": "Chinese folk arts"
+            },
+            {
+              "chinese": "传统民间表演",
+              "english": "traditional folk performance"
+            },
+            {
+              "chinese": "大年三十",
+              "english": "Chinese New Year’s Eve"
+            },
+            {
+              "chinese": "正月初一",
+              "english": "the ﬁrst day of the lunar new year"
+            },
+            {
+              "chinese": "贴春联",
+              "english": "paste Spring Festival couplets"
+            },
+            {
+              "chinese": "红包",
+              "english": "red packet"
+            },
+            {
+              "chinese": "压岁钱",
+              "english": "gift money"
+            },
+            {
+              "chinese": "节日祝福",
+              "english": "festival greetings"
+            },
+            {
+              "chinese": "长寿",
+              "english": "longevity"
+            },
+            {
+              "chinese": "幸福",
+              "english": "happiness"
+            },
+            {
+              "chinese": "黄金周",
+              "english": "golden week"
+            },
+            {
+              "chinese": "国家法定假日",
+              "english": "offcial national holiday"
+            },
+            {
+              "chinese": "祭祖宗",
+              "english": "offer sacriﬁces to one’s ancestors"
+            },
+            {
+              "chinese": "扫墓",
+              "english": "sweep tombs"
+            },
+            {
+              "chinese": "赛龙舟",
+              "english": "dragon-boat racing"
+            },
+            {
+              "chinese": "银河",
+              "english": "the Milky Way"
+            },
+            {
+              "chinese": "合家团聚",
+              "english": "family reunion"
+            },
+            {
+              "chinese": "赏月",
+              "english": "enjoy the moon’s beauty"
+            },
+            {
+              "chinese": "登高",
+              "english": "mountain climbing"
+            },
+            {
+              "chinese": "尊敬老人",
+              "english": "show respect for elders"
+            },
+            {
+              "chinese": "带来好运",
+              "english": "bring good fortune"
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "name": "饮食文化",
+          "terms": [
+            {
+              "chinese": "主食",
+              "english": "staple food"
+            },
+            {
+              "chinese": "水稻",
+              "english": "rice"
+            },
+            {
+              "chinese": "馒头",
+              "english": "steamed bun"
+            },
+            {
+              "chinese": "面条",
+              "english": "noodles"
+            },
+            {
+              "chinese": "农作物",
+              "english": "crop"
+            },
+            {
+              "chinese": "小麦",
+              "english": "wheat"
+            },
+            {
+              "chinese": "海鲜",
+              "english": "seafood"
+            },
+            {
+              "chinese": "家禽",
+              "english": "poultry"
+            },
+            {
+              "chinese": "食材",
+              "english": "ingredient"
+            },
+            {
+              "chinese": "米",
+              "english": "rice"
+            },
+            {
+              "chinese": "油",
+              "english": "cooking oil"
+            },
+            {
+              "chinese": "盐",
+              "english": "salt"
+            },
+            {
+              "chinese": "酱",
+              "english": "sauce"
+            },
+            {
+              "chinese": "醋",
+              "english": "vinegar"
+            },
+            {
+              "chinese": "茶",
+              "english": "tea"
+            },
+            {
+              "chinese": "绿茶",
+              "english": "green tea"
+            },
+            {
+              "chinese": "白酒",
+              "english": "liquor"
+            },
+            {
+              "chinese": "谷物",
+              "english": "grain"
+            },
+            {
+              "chinese": "面粉",
+              "english": "flour"
+            },
+            {
+              "chinese": "面包",
+              "english": "bread"
+            },
+            {
+              "chinese": "糕点",
+              "english": "pastry"
+            },
+            {
+              "chinese": "小吃",
+              "english": "snack"
+            },
+            {
+              "chinese": "配料",
+              "english": "ingredient"
+            },
+            {
+              "chinese": "全鱼",
+              "english": "the whole ﬁsh"
+            },
+            {
+              "chinese": "汤",
+              "english": "soup"
+            },
+            {
+              "chinese": "蔬菜",
+              "english": "vegetables"
+            },
+            {
+              "chinese": "海鲜",
+              "english": "sea food"
+            },
+            {
+              "chinese": "饮料",
+              "english": "beverage"
+            },
+            {
+              "chinese": "颜色",
+              "english": "color"
+            },
+            {
+              "chinese": "味道",
+              "english": "smell"
+            },
+            {
+              "chinese": "口感",
+              "english": "taste"
+            },
+            {
+              "chinese": "营养",
+              "english": "nutrition"
+            },
+            {
+              "chinese": "酸",
+              "english": "sour"
+            },
+            {
+              "chinese": "甜",
+              "english": "sweet"
+            },
+            {
+              "chinese": "苦",
+              "english": "bitter"
+            },
+            {
+              "chinese": "辣",
+              "english": "spicy"
+            },
+            {
+              "chinese": "咸",
+              "english": "salty"
+            },
+            {
+              "chinese": "香味",
+              "english": "scent"
+            },
+            {
+              "chinese": "佐料",
+              "english": "seasoning"
+            },
+            {
+              "chinese": "喝起来口感独特",
+              "english": "have a unique taste"
+            },
+            {
+              "chinese": "颜色较深",
+              "english": "be relatively dark"
+            },
+            {
+              "chinese": "香味和口感",
+              "english": "aroma and taste"
+            },
+            {
+              "chinese": "宴席",
+              "english": "feast / banquet"
+            },
+            {
+              "chinese": "饮食文化",
+              "english": "food culture"
+            },
+            {
+              "chinese": "传统待客之道",
+              "english": "traditional hospitality"
+            },
+            {
+              "chinese": "凉菜",
+              "english": "cold dish"
+            },
+            {
+              "chinese": "开胃菜",
+              "english": "appetizer"
+            },
+            {
+              "chinese": "主菜",
+              "english": "main course"
+            },
+            {
+              "chinese": "热菜",
+              "english": "hot dish"
+            },
+            {
+              "chinese": "烹饪风格",
+              "english": "cooking style"
+            },
+            {
+              "chinese": "菜系",
+              "english": "cuisine"
+            },
+            {
+              "chinese": "特色菜",
+              "english": "speciality"
+            },
+            {
+              "chinese": "采摘时间",
+              "english": "picking time"
+            },
+            {
+              "chinese": "制作工艺",
+              "english": "processing techniques"
+            },
+            {
+              "chinese": "深受欢迎",
+              "english": "enjoy great popularity"
+            },
+            {
+              "chinese": "赢得称号",
+              "english": "win the title of"
+            },
+            {
+              "chinese": "菜谱",
+              "english": "recipe"
+            },
+            {
+              "chinese": "菜单",
+              "english": "menu"
+            },
+            {
+              "chinese": "富含丰富的维生素",
+              "english": "contain rich Vitamin C / be rich in Vitamin C"
+            },
+            {
+              "chinese": "减轻疲劳",
+              "english": "reduce fatigue"
+            },
+            {
+              "chinese": "延缓衰老",
+              "english": "delay aging"
+            },
+            {
+              "chinese": "中医",
+              "english": "traditional Chinese medicine"
+            },
+            {
+              "chinese": "药草",
+              "english": "medical herb"
+            },
+            {
+              "chinese": "医疗保健",
+              "english": "health care"
+            },
+            {
+              "chinese": "副作用",
+              "english": "side effect"
+            },
+            {
+              "chinese": "心",
+              "english": "heart"
+            },
+            {
+              "chinese": "肝",
+              "english": "liver"
+            },
+            {
+              "chinese": "脾",
+              "english": "spleen"
+            },
+            {
+              "chinese": "胃",
+              "english": "stomach"
+            },
+            {
+              "chinese": "肺",
+              "english": "lung"
+            },
+            {
+              "chinese": "肾",
+              "english": "kidney"
+            },
+            {
+              "chinese": "血管",
+              "english": "blood vessels"
+            }
+          ]
+        },
+        {
+          "id": "1.4",
+          "name": "社会文明",
+          "terms": [
+            {
+              "chinese": "四大文明古国",
+              "english": "Four Ancient Civilizations"
+            },
+            {
+              "chinese": "悠久的历史",
+              "english": "long / time-honoured history"
+            },
+            {
+              "chinese": "辉煌灿烂的文化",
+              "english": "brilliant / splendid culture"
+            },
+            {
+              "chinese": "古代社会的发展",
+              "english": "the development of ancient society"
+            },
+            {
+              "chinese": "世界文明的发展",
+              "english": "the development of world civilization"
+            },
+            {
+              "chinese": "加剧全球化进程",
+              "english": "accelerate the process of globalization"
+            },
+            {
+              "chinese": "人类文明的进步",
+              "english": "the progress of human civilization"
+            },
+            {
+              "chinese": "联系东西方文化",
+              "english": "link Eastern and Western cultures"
+            },
+            {
+              "chinese": "和平、友谊之路",
+              "english": "road of peace and friendship"
+            },
+            {
+              "chinese": "精神文化遗产",
+              "english": "spiritual and cultural heritage"
+            },
+            {
+              "chinese": "增强民族凝聚力",
+              "english": "enhance national cohesion"
+            },
+            {
+              "chinese": "爱国主义",
+              "english": "patriotism"
+            },
+            {
+              "chinese": "文化多样性",
+              "english": "cultural diversity"
+            },
+            {
+              "chinese": "多元文化社会",
+              "english": "multicultural society"
+            },
+            {
+              "chinese": "跨文化交流",
+              "english": "cross-cultural communication"
+            },
+            {
+              "chinese": "文化交流与合作",
+              "english": "cultural exchange and cooperation"
+            },
+            {
+              "chinese": "文化繁荣",
+              "english": "cultural prosperity"
+            },
+            {
+              "chinese": "东方文化",
+              "english": "Oriental culture"
+            },
+            {
+              "chinese": "中国结",
+              "english": "Chinese knot"
+            }
+          ]
+        },
+        {
+          "id": "1.5",
+          "name": "传统文化",
+          "terms": [
+            {
+              "chinese": "四书",
+              "english": "the Four Books"
+            },
+            {
+              "chinese": "五经",
+              "english": "the Five Classics"
+            },
+            {
+              "chinese": "四大名著",
+              "english": "the Four Great Classical Novels"
+            },
+            {
+              "chinese": "文学体裁",
+              "english": "literary genre"
+            },
+            {
+              "chinese": "文学创作",
+              "english": "literary creation/works"
+            },
+            {
+              "chinese": "写诗作文",
+              "english": "produce poems and essays"
+            },
+            {
+              "chinese": "诗歌",
+              "english": "poetry"
+            },
+            {
+              "chinese": "散文",
+              "english": "prose"
+            },
+            {
+              "chinese": "小说",
+              "english": "novel"
+            },
+            {
+              "chinese": "戏剧",
+              "english": "drama"
+            },
+            {
+              "chinese": "诗人",
+              "english": "poet"
+            },
+            {
+              "chinese": "现实主义",
+              "english": "realism"
+            },
+            {
+              "chinese": "水浒传",
+              "english": "Water Margin"
+            },
+            {
+              "chinese": "三国演义",
+              "english": "Romance of the Three Kingdoms"
+            },
+            {
+              "chinese": "西游记",
+              "english": "Journey to the West"
+            },
+            {
+              "chinese": "红楼梦",
+              "english": "Dream of the Red Chamber"
+            },
+            {
+              "chinese": "主人公",
+              "english": "protagonist"
+            },
+            {
+              "chinese": "次要人物",
+              "english": "minor character"
+            },
+            {
+              "chinese": "不朽的著作",
+              "english": "immortal masterpiece"
+            },
+            {
+              "chinese": "传统中国画",
+              "english": "traditional Chinese painting"
+            },
+            {
+              "chinese": "中国书画",
+              "english": "Chinese painting and calligraphy"
+            },
+            {
+              "chinese": "画家",
+              "english": "painter"
+            },
+            {
+              "chinese": "绘画",
+              "english": "paint pictures"
+            },
+            {
+              "chinese": "汉字",
+              "english": "Chinese character"
+            },
+            {
+              "chinese": "文房四宝",
+              "english": "the four treasures of the Chinese study"
+            },
+            {
+              "chinese": "笔墨纸砚",
+              "english": "brush, ink, paper and ink stone"
+            },
+            {
+              "chinese": "刺绣",
+              "english": "embroidery"
+            },
+            {
+              "chinese": "剪纸",
+              "english": "Chinese paper cutting"
+            },
+            {
+              "chinese": "儒家",
+              "english": "Confucianism"
+            },
+            {
+              "chinese": "道家",
+              "english": "Taoism"
+            },
+            {
+              "chinese": "孔子",
+              "english": "Confucius"
+            },
+            {
+              "chinese": "孟子",
+              "english": "Mencius"
+            },
+            {
+              "chinese": "老子",
+              "english": "Laozi (Master Lao)"
+            },
+            {
+              "chinese": "庄子",
+              "english": "Zhuangzi (Master Zhuang)"
+            },
+            {
+              "chinese": "中华传统文化",
+              "english": "traditional Chinese culture"
+            },
+            {
+              "chinese": "博大精深",
+              "english": "extensive and profound"
+            },
+            {
+              "chinese": "中国传统哲学思想",
+              "english": "traditional Chinese philosophy"
+            },
+            {
+              "chinese": "中国传统文学作品",
+              "english": "traditional Chinese literary works"
+            },
+            {
+              "chinese": "佛教",
+              "english": "Buddhism"
+            },
+            {
+              "chinese": "金、木、水、火、土",
+              "english": "Metal; Wood; Water; Fire; Earth"
+            },
+            {
+              "chinese": "文化交流",
+              "english": "cultural exchange"
+            },
+            {
+              "chinese": "文化融合",
+              "english": "cultural integration"
+            },
+            {
+              "chinese": "科举考试",
+              "english": "imperial examination"
+            },
+            {
+              "chinese": "中国生肖",
+              "english": "Chinese zodiac"
+            },
+            {
+              "chinese": "神话",
+              "english": "myth"
+            },
+            {
+              "chinese": "传说",
+              "english": "legends"
+            },
+            {
+              "chinese": "中国传统体育运动",
+              "english": "traditional Chinese sports"
+            },
+            {
+              "chinese": "功夫",
+              "english": "kung fu"
+            },
+            {
+              "chinese": "武术",
+              "english": "Chinese martial arts"
+            },
+            {
+              "chinese": "国宝",
+              "english": "national treasure"
+            },
+            {
+              "chinese": "减肥",
+              "english": "lose weight"
+            },
+            {
+              "chinese": "太极拳",
+              "english": "shadow boxing"
+            },
+            {
+              "chinese": "中国传统服饰",
+              "english": "traditional Chinese costume"
+            },
+            {
+              "chinese": "民族服饰",
+              "english": "national costume"
+            },
+            {
+              "chinese": "时装秀",
+              "english": "fashion show"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "旅游地理",
+      "subcategories": [
+        {
+          "id": "2.1",
+          "name": "自然地理概况",
+          "terms": [
+            {
+              "chinese": "高原",
+              "english": "highland"
+            },
+            {
+              "chinese": "山地",
+              "english": "mountainous region"
+            },
+            {
+              "chinese": "平原",
+              "english": "plain"
+            },
+            {
+              "chinese": "盆地",
+              "english": "basin"
+            },
+            {
+              "chinese": "长江",
+              "english": "the Yangtze River"
+            },
+            {
+              "chinese": "黄河",
+              "english": "the Yellow River"
+            },
+            {
+              "chinese": "珠江",
+              "english": "the Pearl River"
+            },
+            {
+              "chinese": "澜沧江",
+              "english": "the Lancang River"
+            },
+            {
+              "chinese": "流经",
+              "english": "run through"
+            },
+            {
+              "chinese": "上游",
+              "english": "the upper reaches"
+            },
+            {
+              "chinese": "中游",
+              "english": "the middle reaches"
+            },
+            {
+              "chinese": "下游",
+              "english": "the lower reaches"
+            },
+            {
+              "chinese": "淡水湖",
+              "english": "freshwater lake"
+            },
+            {
+              "chinese": "咸水湖",
+              "english": "saltwater lake"
+            },
+            {
+              "chinese": "三角洲",
+              "english": "delta"
+            },
+            {
+              "chinese": "五岳",
+              "english": "the Five Great Mountains"
+            },
+            {
+              "chinese": "东岳泰山",
+              "english": "Mount Tai in East China"
+            },
+            {
+              "chinese": "南岳衡山",
+              "english": "Mount Heng in South China"
+            },
+            {
+              "chinese": "西岳华山",
+              "english": "Mount Hua in West China"
+            },
+            {
+              "chinese": "北岳恒山",
+              "english": "Mount Heng in North China"
+            },
+            {
+              "chinese": "中岳嵩山",
+              "english": "Mount Song in Central China"
+            },
+            {
+              "chinese": "名山大川",
+              "english": "famous mountains and great rivers"
+            },
+            {
+              "chinese": "青山绿水",
+              "english": "green hills and clear waters"
+            },
+            {
+              "chinese": "海拔",
+              "english": "at an altitude of... meters"
+            },
+            {
+              "chinese": "平均海拔",
+              "english": "at an average elevation / altitude of"
+            },
+            {
+              "chinese": "深度",
+              "english": "at a depth of... meters"
+            },
+            {
+              "chinese": "长度",
+              "english": "have a length of... meters"
+            },
+            {
+              "chinese": "面积",
+              "english": "cover an area of... square kilometers"
+            },
+            {
+              "chinese": "名列第一／二／三",
+              "english": "rank ﬁrst / second / third…"
+            },
+            {
+              "chinese": "排在……之后位列第几",
+              "english": "rank＋序数词, only after…"
+            },
+            {
+              "chinese": "山川壮丽",
+              "english": "enjoy great landscapes"
+            },
+            {
+              "chinese": "风景秀丽",
+              "english": "beautiful scenery"
+            },
+            {
+              "chinese": "气候宜人",
+              "english": "pleasant climate"
+            },
+            {
+              "chinese": "阳光充足",
+              "english": "enough sunshine"
+            },
+            {
+              "chinese": "生物多样",
+              "english": "diverse living things"
+            },
+            {
+              "chinese": "四季花园",
+              "english": "four-season garden"
+            },
+            {
+              "chinese": "山水画卷",
+              "english": "landscape picture"
+            },
+            {
+              "chinese": "幅员辽阔的",
+              "english": "with a vast territory"
+            },
+            {
+              "chinese": "雄伟壮丽的",
+              "english": "glorious; magniﬁcent"
+            },
+            {
+              "chinese": "曲折蜿蜒的",
+              "english": "winding; wandering"
+            },
+            {
+              "chinese": "地大物博",
+              "english": "vast territory and abundant resources"
+            },
+            {
+              "chinese": "高耸的",
+              "english": "steep; precipitous"
+            },
+            {
+              "chinese": "寒冷",
+              "english": "cold; chilly"
+            },
+            {
+              "chinese": "干燥",
+              "english": "dry; arid"
+            },
+            {
+              "chinese": "炎热",
+              "english": "hot; torrid"
+            },
+            {
+              "chinese": "潮湿",
+              "english": "wet; damp"
+            },
+            {
+              "chinese": "温和",
+              "english": "mild; moderate"
+            },
+            {
+              "chinese": "多雨",
+              "english": "rainy; drizzly"
+            },
+            {
+              "chinese": "寒带",
+              "english": "frigid zone"
+            },
+            {
+              "chinese": "温带",
+              "english": "temperate zone"
+            },
+            {
+              "chinese": "热带",
+              "english": "tropical zone"
+            },
+            {
+              "chinese": "充足的水资源",
+              "english": "enough water resource"
+            },
+            {
+              "chinese": "矿藏",
+              "english": "mineral resource"
+            },
+            {
+              "chinese": "花草树木",
+              "english": "flowers, plants and trees"
+            },
+            {
+              "chinese": "稀有野生动物",
+              "english": "rare wild animals"
+            },
+            {
+              "chinese": "温泉",
+              "english": "hot spring"
+            },
+            {
+              "chinese": "树木",
+              "english": "tree"
+            },
+            {
+              "chinese": "花草",
+              "english": "flower"
+            },
+            {
+              "chinese": "日出",
+              "english": "sunrise"
+            },
+            {
+              "chinese": "日落",
+              "english": "sunset"
+            },
+            {
+              "chinese": "云海",
+              "english": "sea of clouds"
+            },
+            {
+              "chinese": "生态系统",
+              "english": "ecosystem"
+            },
+            {
+              "chinese": "生态环境优越",
+              "english": "a good ecological environment"
+            },
+            {
+              "chinese": "多样性",
+              "english": "diversity"
+            },
+            {
+              "chinese": "濒危动物",
+              "english": "endangered animal"
+            },
+            {
+              "chinese": "野生动植物",
+              "english": "wild animals and plants"
+            },
+            {
+              "chinese": "栖息地",
+              "english": "habitat"
+            },
+            {
+              "chinese": "自然风光",
+              "english": "natural scenery"
+            },
+            {
+              "chinese": "环境保护",
+              "english": "environmental protection"
+            },
+            {
+              "chinese": "生态保护",
+              "english": "ecological protection"
+            }
+          ]
+        },
+        {
+          "id": "2.2",
+          "name": "人文地理概况",
+          "terms": [
+            {
+              "chinese": "国内旅游",
+              "english": "domestic travel"
+            },
+            {
+              "chinese": "出国旅游",
+              "english": "overseas travel"
+            },
+            {
+              "chinese": "生活水平提高",
+              "english": "improvement in the standard of living"
+            },
+            {
+              "chinese": "收入快速增长",
+              "english": "rapid growth in income"
+            },
+            {
+              "chinese": "体验文化",
+              "english": "experience a different culture"
+            },
+            {
+              "chinese": "丰富知识",
+              "english": "increase one’s knowledge"
+            },
+            {
+              "chinese": "拓宽视野",
+              "english": "widen one’s horizons"
+            },
+            {
+              "chinese": "第三产业",
+              "english": "tertiary sector"
+            },
+            {
+              "chinese": "交通",
+              "english": "transportation"
+            },
+            {
+              "chinese": "餐饮",
+              "english": "catering"
+            },
+            {
+              "chinese": "住宿",
+              "english": "accommodation"
+            },
+            {
+              "chinese": "娱乐",
+              "english": "entertainment"
+            },
+            {
+              "chinese": "谋生",
+              "english": "earn a living"
+            },
+            {
+              "chinese": "创造就业机会",
+              "english": "create job opportunities"
+            },
+            {
+              "chinese": "促进经济繁荣",
+              "english": "contribute to economic prosperity"
+            },
+            {
+              "chinese": "朝拜",
+              "english": "worship"
+            },
+            {
+              "chinese": "祈求",
+              "english": "pray for"
+            },
+            {
+              "chinese": "旅游业",
+              "english": "tourism"
+            },
+            {
+              "chinese": "旅行社",
+              "english": "travel agency"
+            },
+            {
+              "chinese": "导游",
+              "english": "tour guide"
+            },
+            {
+              "chinese": "中外游客",
+              "english": "tourists from home and abroad"
+            },
+            {
+              "chinese": "旅游目的地",
+              "english": "tourist destination"
+            },
+            {
+              "chinese": "丰富的旅游资源",
+              "english": "rich tourist resources"
+            },
+            {
+              "chinese": "山西",
+              "english": "Shanxi"
+            },
+            {
+              "chinese": "陕西",
+              "english": "Shaanxi"
+            },
+            {
+              "chinese": "享有盛名",
+              "english": "enjoy a high reputation"
+            },
+            {
+              "chinese": "联合国教科文组织",
+              "english": "United Nations Educational, Scientiﬁc and Cultural Organization"
+            },
+            {
+              "chinese": "世界遗产名录",
+              "english": "UNESCO World Heritage List"
+            },
+            {
+              "chinese": "文化遗产",
+              "english": "cultural heritage"
+            },
+            {
+              "chinese": "自然遗产",
+              "english": "natural heritage"
+            },
+            {
+              "chinese": "文物古迹",
+              "english": "cultural relics and historic sites"
+            },
+            {
+              "chinese": "历史遗址",
+              "english": "historical site"
+            },
+            {
+              "chinese": "名胜古迹",
+              "english": "place of interest"
+            },
+            {
+              "chinese": "度假胜地",
+              "english": "holiday resort"
+            },
+            {
+              "chinese": "人文景观",
+              "english": "cultural landscape"
+            },
+            {
+              "chinese": "旅游目的地",
+              "english": "tourist destination"
+            },
+            {
+              "chinese": "旅游景点",
+              "english": "tourist attraction"
+            },
+            {
+              "chinese": "避暑胜地",
+              "english": "summer resort"
+            },
+            {
+              "chinese": "理想场所",
+              "english": "ideal places"
+            },
+            {
+              "chinese": "绿色旅游",
+              "english": "green tourism"
+            },
+            {
+              "chinese": "生态旅游",
+              "english": "ecological tourism"
+            },
+            {
+              "chinese": "围墙",
+              "english": "fence"
+            },
+            {
+              "chinese": "池塘",
+              "english": "pond"
+            },
+            {
+              "chinese": "假山",
+              "english": "rockery"
+            },
+            {
+              "chinese": "走廊",
+              "english": "corridor"
+            },
+            {
+              "chinese": "省",
+              "english": "province"
+            },
+            {
+              "chinese": "自治区",
+              "english": "autonomous region"
+            },
+            {
+              "chinese": "直辖市",
+              "english": "municipality"
+            },
+            {
+              "chinese": "建筑",
+              "english": "building"
+            },
+            {
+              "chinese": "地方风俗",
+              "english": "local customs"
+            },
+            {
+              "chinese": "少数民族",
+              "english": "ethnic minority"
+            },
+            {
+              "chinese": "民族文化",
+              "english": "ethnic culture"
+            },
+            {
+              "chinese": "传统习俗",
+              "english": "traditional custom"
+            },
+            {
+              "chinese": "古典园林",
+              "english": "classical garden"
+            },
+            {
+              "chinese": "紫禁城",
+              "english": "the Forbidden City"
+            },
+            {
+              "chinese": "皇家宫殿",
+              "english": "imperial palace"
+            },
+            {
+              "chinese": "皇家园林",
+              "english": "royal garden"
+            },
+            {
+              "chinese": "御花园",
+              "english": "imperial garden"
+            },
+            {
+              "chinese": "天坛",
+              "english": "the Temple of Heaven"
+            },
+            {
+              "chinese": "人民大会堂",
+              "english": "the Great Hall of People"
+            },
+            {
+              "chinese": "故宫博物院",
+              "english": "the Imperial Palace Museum"
+            },
+            {
+              "chinese": "独具匠心",
+              "english": "unique / creative"
+            },
+            {
+              "chinese": "举世闻名",
+              "english": "world-famous"
+            },
+            {
+              "chinese": "历史悠久",
+              "english": "have a long history"
+            },
+            {
+              "chinese": "得名于",
+              "english": "get one's name from / be named after"
+            },
+            {
+              "chinese": "精心设计的",
+              "english": "carefully designed"
+            },
+            {
+              "chinese": "各式各样的",
+              "english": "with a wide variety of"
+            },
+            {
+              "chinese": "精巧的",
+              "english": "delicate; exquisite"
+            },
+            {
+              "chinese": "金碧辉煌",
+              "english": "in splendid colors"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "社会发展",
+      "subcategories": [
+        {
+          "id": "3.1",
+          "name": "中国外交",
+          "terms": [
+            {
+              "chinese": "维护世界和平",
+              "english": "maintain world peace"
+            },
+            {
+              "chinese": "促进共同发展",
+              "english": "promote common development"
+            },
+            {
+              "chinese": "和平",
+              "english": "peace"
+            },
+            {
+              "chinese": "发展",
+              "english": "development"
+            },
+            {
+              "chinese": "繁荣",
+              "english": "prosperity"
+            },
+            {
+              "chinese": "合作",
+              "english": "cooperation"
+            },
+            {
+              "chinese": "共赢",
+              "english": "mutual beneﬁt"
+            },
+            {
+              "chinese": "人类命运共同体",
+              "english": "a community with a shared future for humanity"
+            },
+            {
+              "chinese": "国际秩序",
+              "english": "international order"
+            },
+            {
+              "chinese": "反恐",
+              "english": "anti-terrorism"
+            },
+            {
+              "chinese": "国家软实力",
+              "english": "national soft power"
+            },
+            {
+              "chinese": "国际地位",
+              "english": "international status"
+            },
+            {
+              "chinese": "国际影响力",
+              "english": "international influence"
+            },
+            {
+              "chinese": "内政",
+              "english": "domestic affairs"
+            },
+            {
+              "chinese": "政府官员",
+              "english": "government oﬃcials"
+            },
+            {
+              "chinese": "国际关系",
+              "english": "international relations"
+            },
+            {
+              "chinese": "国际事务",
+              "english": "international affairs"
+            },
+            {
+              "chinese": "机遇和挑战",
+              "english": "opportunities and challenges"
+            },
+            {
+              "chinese": "双赢",
+              "english": "win-win cooperation"
+            },
+            {
+              "chinese": "改革开放政策",
+              "english": "the reform and opening-up policy"
+            },
+            {
+              "chinese": "中国梦",
+              "english": "the Chinese Dream"
+            },
+            {
+              "chinese": "社会主义核心价值观",
+              "english": "socialist core values"
+            },
+            {
+              "chinese": "和平合作",
+              "english": "peace and cooperation"
+            },
+            {
+              "chinese": "开放包容",
+              "english": "openness and inclusiveness"
+            }
+          ]
+        },
+        {
+          "id": "3.2",
+          "name": "中国经贸",
+          "terms": [
+            {
+              "chinese": "发展中经济体",
+              "english": "developing economy"
+            },
+            {
+              "chinese": "欠发达经济体",
+              "english": "underdeveloped economy"
+            },
+            {
+              "chinese": "经贸",
+              "english": "economy and foreign trade"
+            },
+            {
+              "chinese": "贸易战",
+              "english": "trade war"
+            },
+            {
+              "chinese": "世界贸易组织",
+              "english": "World Trade Organization (WTO)"
+            },
+            {
+              "chinese": "贸易冲突和摩擦",
+              "english": "trade conflicts and frictions"
+            },
+            {
+              "chinese": "贸易伙伴",
+              "english": "trade partner"
+            },
+            {
+              "chinese": "全球金融危机的爆发",
+              "english": "the outbreak of the global ﬁnancial crisis"
+            },
+            {
+              "chinese": "推进经济全球化",
+              "english": "promote economic globalization"
+            },
+            {
+              "chinese": "反对贸易保护主义",
+              "english": "oppose trade protectionism"
+            },
+            {
+              "chinese": "对外开放的扩大",
+              "english": "open wider to the outside world"
+            },
+            {
+              "chinese": "转变发展方式",
+              "english": "transform the growth mode"
+            },
+            {
+              "chinese": "优化经济结构",
+              "english": "optimize the economic structure"
+            },
+            {
+              "chinese": "转换增长动力",
+              "english": "foster new drivers for growth"
+            },
+            {
+              "chinese": "供给侧结构性改革",
+              "english": "supply-side structural reform"
+            },
+            {
+              "chinese": "扩大内需",
+              "english": "expand domestic demand"
+            },
+            {
+              "chinese": "提升社会生产效率",
+              "english": "boost social productivity"
+            },
+            {
+              "chinese": "开放型经济",
+              "english": "open economy"
+            },
+            {
+              "chinese": "对外投资",
+              "english": "invest in foreign countries"
+            },
+            {
+              "chinese": "政府投资",
+              "english": "government funds"
+            },
+            {
+              "chinese": "国内生产总值",
+              "english": "gross domestic product (GDP)"
+            },
+            {
+              "chinese": "人均可支配收入",
+              "english": "per capita disposable income"
+            },
+            {
+              "chinese": "失业率",
+              "english": "the rate of unemployment"
+            },
+            {
+              "chinese": "城市化",
+              "english": "urbanization"
+            },
+            {
+              "chinese": "商业化",
+              "english": "commercialization"
+            },
+            {
+              "chinese": "新兴产业",
+              "english": "emerging industry"
+            },
+            {
+              "chinese": "传统产业",
+              "english": "traditional industry"
+            },
+            {
+              "chinese": "消费、投资、出口",
+              "english": "consumption, investment and exports"
+            },
+            {
+              "chinese": "海上丝绸之路",
+              "english": "the Maritime Silk Road"
+            },
+            {
+              "chinese": "经济特区",
+              "english": "special economic zone"
+            },
+            {
+              "chinese": "试验田",
+              "english": "a pilot ﬁeld"
+            },
+            {
+              "chinese": "自由贸易",
+              "english": "free trade"
+            },
+            {
+              "chinese": "自由贸易试验区",
+              "english": "pilot free trade zone"
+            },
+            {
+              "chinese": "数字货币",
+              "english": "digital currency"
+            },
+            {
+              "chinese": "虚拟货币",
+              "english": "virtual currency"
+            },
+            {
+              "chinese": "扫码/移动支付",
+              "english": "mobile payment"
+            },
+            {
+              "chinese": "网购",
+              "english": "online shopping"
+            },
+            {
+              "chinese": "快递服务",
+              "english": "courier service"
+            },
+            {
+              "chinese": "企业家",
+              "english": "entrepreneurs"
+            },
+            {
+              "chinese": "共享经济",
+              "english": "sharing economy"
+            },
+            {
+              "chinese": "市场经济",
+              "english": "market economy"
+            },
+            {
+              "chinese": "生产力",
+              "english": "productivity"
+            },
+            {
+              "chinese": "跨国公司",
+              "english": "transnational corporation"
+            },
+            {
+              "chinese": "国有企业",
+              "english": "state-owned enterprise"
+            },
+            {
+              "chinese": "私营企业",
+              "english": "privately-run enterprise"
+            },
+            {
+              "chinese": "合资企业",
+              "english": "joint venture"
+            }
+          ]
+        },
+        {
+          "id": "3.3",
+          "name": "中国科技",
+          "terms": [
+            {
+              "chinese": "科技",
+              "english": "science and technology"
+            },
+            {
+              "chinese": "基础研究",
+              "english": "basic research"
+            },
+            {
+              "chinese": "创新型国家",
+              "english": "innovation-oriented country"
+            },
+            {
+              "chinese": "新兴产业",
+              "english": "emerging industries"
+            },
+            {
+              "chinese": "自主创新",
+              "english": "independent innovation"
+            },
+            {
+              "chinese": "国际竞争力",
+              "english": "international competitiveness"
+            },
+            {
+              "chinese": "人工智能",
+              "english": "artiﬁcial intelligence"
+            },
+            {
+              "chinese": "智能产业",
+              "english": "intelligent industry"
+            },
+            {
+              "chinese": "虚拟现实",
+              "english": "virtual reality"
+            },
+            {
+              "chinese": "云计算",
+              "english": "cloud computing"
+            },
+            {
+              "chinese": "数字中国",
+              "english": "digital China"
+            },
+            {
+              "chinese": "深海探测",
+              "english": "deep-water exploration"
+            },
+            {
+              "chinese": "大飞机",
+              "english": "large aircraft"
+            },
+            {
+              "chinese": "无人飞船",
+              "english": "unmanned spaceship"
+            },
+            {
+              "chinese": "载人航天",
+              "english": "Manned Space Flight"
+            },
+            {
+              "chinese": "卫星导航",
+              "english": "satellite navigation"
+            },
+            {
+              "chinese": "转基因食品",
+              "english": "genetically modiﬁed food (GMF)"
+            },
+            {
+              "chinese": "电子商务",
+              "english": "e-commerce"
+            },
+            {
+              "chinese": "移动互联支付",
+              "english": "mobile payment"
+            },
+            {
+              "chinese": "生物技术",
+              "english": "biotechnology"
+            },
+            {
+              "chinese": "知识产权",
+              "english": "intellectual property"
+            },
+            {
+              "chinese": "高新技术产业",
+              "english": "high-tech industry"
+            },
+            {
+              "chinese": "交通工具",
+              "english": "mode of transport"
+            },
+            {
+              "chinese": "高铁",
+              "english": "high-speed rail"
+            },
+            {
+              "chinese": "移动应用程序",
+              "english": "mobile application"
+            },
+            {
+              "chinese": "共享单车",
+              "english": "bicycle sharing"
+            }
+          ]
+        },
+        {
+          "id": "3.4",
+          "name": "中国环保",
+          "terms": [
+            {
+              "chinese": "可持续发展",
+              "english": "the sustainable development of"
+            },
+            {
+              "chinese": "重大自然灾害",
+              "english": "major natural disasters"
+            },
+            {
+              "chinese": "节能减排",
+              "english": "energy conservation and emission reduction"
+            },
+            {
+              "chinese": "煤炭",
+              "english": "coal"
+            },
+            {
+              "chinese": "石油",
+              "english": "petroleum"
+            },
+            {
+              "chinese": "天然气",
+              "english": "natural gas"
+            },
+            {
+              "chinese": "清洁能源",
+              "english": "clean energy"
+            },
+            {
+              "chinese": "太阳能",
+              "english": "solar energy"
+            },
+            {
+              "chinese": "风能",
+              "english": "wind energy"
+            },
+            {
+              "chinese": "核能",
+              "english": "nuclear energy"
+            },
+            {
+              "chinese": "减少温室气体排放",
+              "english": "reduce greenhouse gas emission"
+            },
+            {
+              "chinese": "全球变暖",
+              "english": "global warming; the warming of the planet"
+            },
+            {
+              "chinese": "大气污染",
+              "english": "air pollution"
+            },
+            {
+              "chinese": "土地沙漠化",
+              "english": "land desertiﬁcation"
+            },
+            {
+              "chinese": "水土流失",
+              "english": "soil erosion"
+            },
+            {
+              "chinese": "自然保护区",
+              "english": "nature reserve"
+            },
+            {
+              "chinese": "二氧化碳",
+              "english": "carbon dioxide"
+            },
+            {
+              "chinese": "汽车尾气排放",
+              "english": "motor vehicle exhaust"
+            },
+            {
+              "chinese": "空气污染",
+              "english": "air pollution"
+            },
+            {
+              "chinese": "可再生能源",
+              "english": "renewable resources"
+            },
+            {
+              "chinese": "不可再生能源",
+              "english": "non-renewable resources"
+            },
+            {
+              "chinese": "环保产品",
+              "english": "environment-friendly product"
+            },
+            {
+              "chinese": "一次性产品",
+              "english": "disposable product"
+            },
+            {
+              "chinese": "能源短缺",
+              "english": "energy shortage"
+            },
+            {
+              "chinese": "濒危物种",
+              "english": "endangered species"
+            },
+            {
+              "chinese": "稀有物种",
+              "english": "rare species"
+            },
+            {
+              "chinese": "受威胁物种",
+              "english": "threatened species"
+            },
+            {
+              "chinese": "生物多样性",
+              "english": "biological diversity"
+            },
+            {
+              "chinese": "洪灾",
+              "english": "flood"
+            },
+            {
+              "chinese": "旱灾",
+              "english": "drought"
+            },
+            {
+              "chinese": "地震",
+              "english": "earthquake"
+            },
+            {
+              "chinese": "沙尘暴",
+              "english": "sand storm"
+            },
+            {
+              "chinese": "低碳城市",
+              "english": "low-carbon city"
+            },
+            {
+              "chinese": "环境污染日益加剧",
+              "english": "increasing environmental pollution"
+            },
+            {
+              "chinese": "资源的合理利用",
+              "english": "reasonable utilization of resources"
+            },
+            {
+              "chinese": "提高公众意识",
+              "english": "improve people’s awareness"
+            }
+          ]
+        },
+        {
+          "id": "3.5",
+          "name": "中国民生",
+          "terms": [
+            {
+              "chinese": "小康社会",
+              "english": "a moderately prosperous society"
+            },
+            {
+              "chinese": "城镇化",
+              "english": "urbanization"
+            },
+            {
+              "chinese": "工业化",
+              "english": "industrialization"
+            },
+            {
+              "chinese": "人口老龄化",
+              "english": "population aging"
+            },
+            {
+              "chinese": "社会保障体系",
+              "english": "social security system"
+            },
+            {
+              "chinese": "预期寿命",
+              "english": "life expectancy"
+            },
+            {
+              "chinese": "城乡",
+              "english": "urban and rural area"
+            },
+            {
+              "chinese": "沿海城市",
+              "english": "coastal city"
+            },
+            {
+              "chinese": "现代化建设",
+              "english": "modernization construction"
+            },
+            {
+              "chinese": "城乡建设",
+              "english": "urban and rural construction"
+            },
+            {
+              "chinese": "消除贫困",
+              "english": "eliminate poverty"
+            },
+            {
+              "chinese": "民生",
+              "english": "people’s livelihood"
+            },
+            {
+              "chinese": "食品安全",
+              "english": "food safety"
+            },
+            {
+              "chinese": "义务教育",
+              "english": "compulsory education"
+            },
+            {
+              "chinese": "高等教育",
+              "english": "higher education"
+            },
+            {
+              "chinese": "职业教育",
+              "english": "vocational education"
+            },
+            {
+              "chinese": "继续教育",
+              "english": "continuing education"
+            },
+            {
+              "chinese": "网络教育",
+              "english": "online education"
+            },
+            {
+              "chinese": "远程教育",
+              "english": "distance education"
+            },
+            {
+              "chinese": "应试教育",
+              "english": "examination-oriented education"
+            },
+            {
+              "chinese": "素质教育",
+              "english": "quality-oriented education"
+            },
+            {
+              "chinese": "道德教育",
+              "english": "moral education"
+            },
+            {
+              "chinese": "科教兴国",
+              "english": "invigorate China through science and education"
+            },
+            {
+              "chinese": "教育体制",
+              "english": "educational system"
+            },
+            {
+              "chinese": "教育公平",
+              "english": "educational equality"
+            },
+            {
+              "chinese": "全面发展",
+              "english": "all-round development"
+            },
+            {
+              "chinese": "综合素质",
+              "english": "comprehensive quality"
+            },
+            {
+              "chinese": "世界一流大学",
+              "english": "world-class university"
+            },
+            {
+              "chinese": "世界一流学科",
+              "english": "world-class discipline"
+            },
+            {
+              "chinese": "重点高校",
+              "english": "key university"
+            },
+            {
+              "chinese": "文科",
+              "english": "liberal arts"
+            },
+            {
+              "chinese": "理工科",
+              "english": "science and engineering"
+            },
+            {
+              "chinese": "教学设施",
+              "english": "teaching facilities"
+            },
+            {
+              "chinese": "寄宿学校",
+              "english": "boarding school"
+            },
+            {
+              "chinese": "人力资源",
+              "english": "human resources"
+            },
+            {
+              "chinese": "高考",
+              "english": "college entrance examination"
+            },
+            {
+              "chinese": "学费",
+              "english": "tuition fee"
+            },
+            {
+              "chinese": "奖学金",
+              "english": "scholarship"
+            },
+            {
+              "chinese": "助学金",
+              "english": "student grant"
+            },
+            {
+              "chinese": "学生贷款",
+              "english": "student loan"
+            },
+            {
+              "chinese": "留学生",
+              "english": "student studying abroad"
+            },
+            {
+              "chinese": "国际学生",
+              "english": "international student"
+            },
+            {
+              "chinese": "交换生",
+              "english": "exchange student"
+            },
+            {
+              "chinese": "竞争激烈的社会",
+              "english": "a highly competitive society"
+            },
+            {
+              "chinese": "创新精神",
+              "english": "spirit of innovation"
+            },
+            {
+              "chinese": "独立思考",
+              "english": "independent thinking"
+            },
+            {
+              "chinese": "问题解决能力",
+              "english": "problem-solving ability"
+            },
+            {
+              "chinese": "传授知识",
+              "english": "impart knowledge"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
