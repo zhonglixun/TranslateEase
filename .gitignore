@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build artifacts (if any)
+dist/
+build/
+
+# Electron/Capacitor specific (if introduced later)
+out/
+release/
+release-builds/
+platforms/
+android/
+ios/
