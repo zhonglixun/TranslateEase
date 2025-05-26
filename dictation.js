@@ -47,8 +47,19 @@ function loadDictationContent(terms) {
     return;
   }
 
+  // 过滤掉已记住的词汇
+  const filteredTerms = terms.filter(
+    (term) => !isWordRemembered(term.chinese, term.english)
+  );
+
+  if (filteredTerms.length === 0) {
+    dictationData = [];
+    updateDictationDisplay();
+    return;
+  }
+
   // 复制数据并重置状态
-  dictationData = [...terms];
+  dictationData = [...filteredTerms];
   currentQuestionIndex = 0;
   dictationResults = [];
 
@@ -295,12 +306,72 @@ function showAnswerFeedback(isCorrect, correctAnswer, skipped = false) {
 }
 
 // 检查答案
+// 检查答案
 function checkAnswer(userAnswer, correctAnswer) {
-  // 简单的字符串比较，可以根据需要增加更复杂的匹配逻辑
-  const normalizedUser = userAnswer.toLowerCase().trim();
-  const normalizedCorrect = correctAnswer.toLowerCase().trim();
+  // 1. 标准化用户输入
+  const normalizedUser = normalizeString(userAnswer);
 
-  return normalizedUser === normalizedCorrect;
+  // 2. 处理"/"逻辑：将原始正确答案按" / "分割成多个选项
+  const correctOptions = correctAnswer.split(" / ");
+
+  // 3. 遍历所有原始正确选项，进行匹配
+  for (const option of correctOptions) {
+    if (matchSingleOption(normalizedUser, option)) {
+      return true;
+    }
+  }
+
+  // 4. 最后检查用户输入是否直接等于完整的正确答案
+  if (matchSingleOption(normalizedUser, correctAnswer)) {
+    return true;
+  }
+
+  return false;
+}
+
+// 标准化字符串：处理空格和可选括号内容
+function normalizeString(str) {
+  return str
+    .trim()
+    .replace(/\s+/g, " ")
+    .replace(/\s*\([^)]*\)/g, "");
+}
+
+// 匹配单个选项（处理标准化和XX逻辑）
+function matchSingleOption(normalizedUser, option) {
+  const normalizedOption = normalizeString(option);
+
+  // 如果选项包含"XX"，使用正则匹配
+  if (normalizedOption.toLowerCase().includes("xx")) {
+    return matchWithRules(normalizedUser, normalizedOption);
+  } else {
+    // 否则，进行严格相等匹配
+    return normalizedUser === normalizedOption;
+  }
+}
+
+// 辅助函数：根据规则匹配用户输入和单个正确选项 (仅处理包含XX的情况)
+function matchWithRules(user, correct) {
+  // 4. 处理“XX”逻辑：特殊处理包含XX的情况
+  if (correct.toLowerCase().includes("xx")) {
+    // 将正确答案按XX分割，并构建正则表达式
+    const parts = correct.split(/xx/i);
+    let regexString = "^";
+    for (let i = 0; i < parts.length; i++) {
+      // 转义特殊字符，保持大小写
+      regexString += parts[i].replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      if (i < parts.length - 1) {
+        // XX可以匹配 'XX' (不区分大小写) 或 任何数字
+        regexString += "(?:xx|\\d+)";
+      }
+    }
+    regexString += "$";
+    const xxRegex = new RegExp(regexString, "i"); // XX匹配不区分大小写
+    return xxRegex.test(user);
+  }
+
+  // 不包含XX的情况不在此函数处理，由 checkAnswer 直接进行严格相等匹配
+  return false; // 理论上这行代码不会被执行，因为调用前已判断是否包含XX
 }
 
 // 显示默写结果

@@ -198,19 +198,32 @@
                   <h4>智能匹配逻辑：</h4>
                   <ul>
                     <li>
-                      <strong>核心逻辑</strong>：标准答案与用户输入逐词匹配
+                      <strong>核心逻辑</strong>：标准答案与用户输入逐词匹配。
                     </li>
                     <li>
-                      <strong>"/"逻辑</strong>：支持选项输入，A或B或A/B都正确
-                    </li>
-                    <li><strong>"()"逻辑</strong>：括号内容可选，不影响匹配</li>
-                    <li><strong>大小写区分</strong>：严格区分大小写</li>
-                    <li>
-                      <strong>"XX"逻辑</strong
-                      >：XX可用任何数字替代（不区分大小写）
+                      <strong>“/”逻辑</strong
+                      >：支持用户输入选项。比如对于答案flourishing / prosperous
+                      culture而言。以下三种都是正确输入“flourishing
+                      culture”，“prosperous culture”，“flourishing / prosperous
+                      culture”都算正确。
                     </li>
                     <li>
-                      <strong>空格处理</strong>：忽略首尾空格和多余连续空格
+                      <strong>“()”逻辑</strong>：括号内内容可选，不影响匹配。
+                    </li>
+                    <li>
+                      <strong>大小写区分</strong
+                      >：严格区分大小写。例如，“Apple”和“apple”将被视为不同的词汇。
+                    </li>
+                    <li>
+                      <strong>“XX”逻辑</strong
+                      >：如果标准答案包含“XX”，则用户输入“XX”（不区分大小写）或任何数字（不区分大小写）都将被视为正确。例如，如果标准答案为
+                      "Chapter XX"，则用户输入 "chapter xx", "Chapter 20",
+                      "chapter 1" 等都算正确。此规则是全局大小写区分规则的特例。
+                    </li>
+                    <li>
+                      <strong>空格处理</strong
+                      >：首尾空格或多余的连续空格将被忽略。例如，“ apple pie
+                      ”和“apple pie”将被视为与“apple pie”相同
                     </li>
                   </ul>
                 </div>
