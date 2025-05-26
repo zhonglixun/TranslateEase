@@ -164,8 +164,17 @@ function initializeEventListeners() {
   // 汉堡菜单
   const hamburgerMenu = document.getElementById("hamburger-menu");
   const sidebar = document.getElementById("sidebar");
+  const sidebarOverlay = document.getElementById("sidebar-overlay");
+
   hamburgerMenu.addEventListener("click", () => {
     sidebar.classList.toggle("mobile-open");
+    sidebarOverlay.classList.toggle("visible");
+  });
+
+  // 点击遮罩关闭侧边栏
+  sidebarOverlay.addEventListener("click", () => {
+    sidebar.classList.remove("mobile-open");
+    sidebarOverlay.classList.remove("visible");
   });
 
   // 全局搜索
@@ -256,8 +265,10 @@ function selectSubsection(categoryId, subsectionId) {
 
   // 在小屏幕下关闭导航栏
   const sidebar = document.getElementById("sidebar");
+  const sidebarOverlay = document.getElementById("sidebar-overlay");
   if (sidebar.classList.contains("mobile-open")) {
     sidebar.classList.remove("mobile-open");
+    sidebarOverlay.classList.remove("visible");
   }
 
   // 更新当前选择
