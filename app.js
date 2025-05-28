@@ -169,12 +169,14 @@ function initializeEventListeners() {
   hamburgerMenu.addEventListener("click", () => {
     sidebar.classList.toggle("mobile-open");
     sidebarOverlay.classList.toggle("visible");
+    hamburgerMenu.classList.toggle("open"); // 添加或移除open类
   });
 
   // 点击遮罩关闭侧边栏
   sidebarOverlay.addEventListener("click", () => {
     sidebar.classList.remove("mobile-open");
     sidebarOverlay.classList.remove("visible");
+    hamburgerMenu.classList.remove("open"); // 移除open类
   });
 
   // 全局搜索
@@ -226,17 +228,21 @@ function toggleSection(categoryId) {
 
   // 折叠所有其他章节
   document.querySelectorAll(".section-header").forEach((header) => {
-    header.classList.remove("expanded", "active");
-  });
-  document.querySelectorAll(".subsection-list").forEach((list) => {
-    list.classList.remove("expanded");
+    if (header !== sectionHeader) {
+      header.classList.remove("expanded", "active");
+      const otherSubsectionList = document.querySelector(
+        `[data-category-id="${header.dataset.categoryId}"].subsection-list`
+      );
+      if (otherSubsectionList) {
+        otherSubsectionList.classList.remove("expanded");
+      }
+    }
   });
 
   // 切换当前章节
-  if (!isExpanded) {
-    sectionHeader.classList.add("expanded", "active");
-    subsectionList.classList.add("expanded");
-  }
+  sectionHeader.classList.toggle("expanded", !isExpanded);
+  sectionHeader.classList.toggle("active", !isExpanded);
+  subsectionList.classList.toggle("expanded", !isExpanded);
 }
 
 // 选择子章节
@@ -266,9 +272,11 @@ function selectSubsection(categoryId, subsectionId) {
   // 在小屏幕下关闭导航栏
   const sidebar = document.getElementById("sidebar");
   const sidebarOverlay = document.getElementById("sidebar-overlay");
+  const hamburgerMenu = document.getElementById("hamburger-menu"); // 获取汉堡菜单元素
   if (sidebar.classList.contains("mobile-open")) {
     sidebar.classList.remove("mobile-open");
     sidebarOverlay.classList.remove("visible");
+    hamburgerMenu.classList.remove("open"); // 移除open类，使图标恢复
   }
 
   // 更新当前选择

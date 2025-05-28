@@ -3,6 +3,12 @@
 let isDictationRandomMode = false;
 let isDictationChinese = false;
 
+// 音频对象
+const successAudio = new Audio("audio/success.wav");
+const errorAudio = new Audio("audio/error.mp3");
+errorAudio.volume = 1.0;
+errorAudio.playbackRate = 1.5; // 设置播放速度为1.5倍，可以根据需要调整
+
 // 初始化默写模块事件
 function initializeDictationEvents() {
   // 模式切换按钮
@@ -163,6 +169,13 @@ function submitAnswer() {
   // 显示反馈
   showAnswerFeedback(isCorrect, correctAnswer);
 
+  // 播放音效
+  if (isCorrect) {
+    playSound(successAudio);
+  } else {
+    playSound(errorAudio);
+  }
+
   // 更新UI状态
   document.getElementById("submit-answer").style.display = "none";
   document.getElementById("next-question").style.display = "inline-block";
@@ -191,6 +204,9 @@ function showAnswer() {
 
   // 显示答案
   showAnswerFeedback(false, correctAnswer, true);
+
+  // 播放音效
+  playSound(errorAudio);
 
   // 更新UI状态
   document.getElementById("submit-answer").style.display = "none";
@@ -303,6 +319,12 @@ function showAnswerFeedback(isCorrect, correctAnswer, skipped = false) {
 
   // 清除输入框内容
   answerInput.value = "";
+}
+
+// 播放音效辅助函数
+function playSound(audio) {
+  audio.currentTime = 0; // 重置播放时间，确保可以重复播放
+  audio.play().catch((e) => console.error("播放音频失败:", e));
 }
 
 // 检查答案
