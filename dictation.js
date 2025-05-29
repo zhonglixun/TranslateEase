@@ -330,22 +330,80 @@ function playSound(audio) {
 // 检查答案
 // 检查答案
 function checkAnswer(userAnswer, correctAnswer) {
-  // 1. 标准化用户输入
   const normalizedUser = normalizeString(userAnswer);
+  const originalNormalizedCorrectAnswer = normalizeString(correctAnswer);
 
-  // 2. 处理"/"逻辑：将原始正确答案按" / "分割成多个选项
-  const correctOptions = correctAnswer.split(" / ");
+  // 1. Direct match with the full normalized original answer
+  if (matchSingleOption(normalizedUser, originalNormalizedCorrectAnswer)) {
+    return true;
+  }
 
-  // 3. 遍历所有原始正确选项，进行匹配
-  for (const option of correctOptions) {
-    if (matchSingleOption(normalizedUser, option)) {
-      return true;
+  // 2. Handle "/" logic
+  if (correctAnswer.includes(" / ")) {
+    const rawParts = correctAnswer.split(" / ").map((p) => p.trim()); // Use raw parts for suffix logic
+    if (rawParts.length > 1) {
+      const generatedOptions = [];
+      const lastRawPart = rawParts[rawParts.length - 1];
+
+      // Corrected commonSuffix logic:
+      // Find the first space in the lastRawPart to identify the start of the common suffix.
+      // This handles cases like "collapse in XX (year)" where common suffix is " in XX (year)".
+      const firstSpaceInLastRawPart = lastRawPart.indexOf(" ");
+      let commonSuffix = "";
+      if (firstSpaceInLastRawPart !== -1) {
+        commonSuffix = lastRawPart.substring(firstSpaceInLastRawPart); // Includes the leading space
+      }
+
+      for (let i = 0; i < rawParts.length; i++) {
+        const currentRawPart = rawParts[i];
+        if (i === rawParts.length - 1) {
+          // The last part itself is an option. Normalize it.
+          generatedOptions.push(normalizeString(currentRawPart));
+        } else {
+          // For other parts, append the commonSuffix. Normalize the result.
+          // e.g., rawParts[0] ("end") + commonSuffix (" in XX (year)") -> normalizeString("end in XX (year)") -> "end in XX"
+          generatedOptions.push(normalizeString(currentRawPart + commonSuffix));
+        }
+      }
+
+      const uniqueGeneratedOptions = [...new Set(generatedOptions)];
+      for (const opt of uniqueGeneratedOptions) {
+        if (matchSingleOption(normalizedUser, opt)) {
+          return true;
+        }
+      }
     }
   }
 
-  // 4. 最后检查用户输入是否直接等于完整的正确答案
-  if (matchSingleOption(normalizedUser, correctAnswer)) {
-    return true;
+  // 3. Handle ";" logic for multiple choice answers
+  if (correctAnswer.includes(";")) {
+    const multiPartOptions = correctAnswer
+      .split(";")
+      .map((p) => normalizeString(p.trim()));
+    const normalizedUserParts = normalizedUser
+      .split(";")
+      .map((p) => p.trim())
+      .filter((p) => p.length > 0);
+
+    // Check if user's input is a valid sequence of the correct options
+    if (normalizedUserParts.length > 0) {
+      // Iterate through all possible start positions in multiPartOptions
+      for (
+        let i = 0;
+        i <= multiPartOptions.length - normalizedUserParts.length;
+        i++
+      ) {
+        let segmentMatch = true;
+        // Check if the user parts match the segment of correct options starting at i
+        for (let j = 0; j < normalizedUserParts.length; j++) {
+          if (normalizedUserParts[j] !== multiPartOptions[i + j]) {
+            segmentMatch = false;
+            break;
+          }
+        }
+        if (segmentMatch) return true;
+      }
+    }
   }
 
   return false;
