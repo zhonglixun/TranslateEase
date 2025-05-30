@@ -203,11 +203,11 @@ function handleFlashcardKeyboard(e) {
       break;
     case "1":
       e.preventDefault();
-      markCardKnowledge(false); // 不认识
+      markCardKnowledge(true); // 认识
       break;
     case "2":
       e.preventDefault();
-      markCardKnowledge(true); // 认识
+      markCardKnowledge(false); // 不认识
       break;
   }
 }
