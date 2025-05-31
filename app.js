@@ -19,6 +19,83 @@ let dictationData = [];
 let currentDictationIndex = 0;
 let dictationAnswered = 0;
 
+// 提示框相关变量
+let tooltipTimeout; // 用于控制提示框显示时延
+let hideTooltipTimeout; // 用于控制提示框隐藏时延
+let currentTooltipElement = null; // 当前显示的提示框元素
+
+// 显示提示框函数
+function showTooltip(
+  element,
+  message,
+  delay = 300,
+  duration = 2000,
+  hideDelay = 200
+) {
+  // 检查是否是触控设备
+  const isTouchDevice =
+    "ontouchstart" in window ||
+    navigator.maxTouchPoints > 0 ||
+    navigator.msMaxTouchPoints > 0;
+  if (isTouchDevice) {
+    return; // 触控设备不显示提示框
+  }
+
+  // 如果已经有提示框显示，先隐藏它
+  if (currentTooltipElement) {
+    clearTimeout(tooltipTimeout);
+    clearTimeout(hideTooltipTimeout);
+    currentTooltipElement.remove();
+    currentTooltipElement = null;
+  }
+
+  // 创建提示框元素
+  const tooltip = document.createElement("div");
+  tooltip.className = "tooltip";
+  tooltip.textContent = message;
+  document.body.appendChild(tooltip);
+  currentTooltipElement = tooltip;
+
+  // 获取元素位置和大小
+  const rect = element.getBoundingClientRect();
+
+  // 设置提示框位置 (居中显示在元素下方)
+  tooltip.style.left = `${
+    rect.left + rect.width / 2 - tooltip.offsetWidth / 2
+  }px`;
+  tooltip.style.top = `${rect.bottom + 10}px`; // 距离元素下方10px
+
+  // 设置显示时延
+  tooltipTimeout = setTimeout(() => {
+    tooltip.style.opacity = "1";
+
+    // 设置最大显示时长
+    hideTooltipTimeout = setTimeout(() => {
+      tooltip.style.opacity = "0";
+      setTimeout(() => {
+        if (currentTooltipElement === tooltip) {
+          tooltip.remove();
+          currentTooltipElement = null;
+        }
+      }, hideDelay); // 隐藏时延
+    }, duration);
+  }, delay);
+}
+
+// 隐藏提示框函数
+function hideTooltip() {
+  if (currentTooltipElement) {
+    clearTimeout(tooltipTimeout);
+    clearTimeout(hideTooltipTimeout);
+    currentTooltipElement.style.opacity = "0";
+    const tooltipToRemove = currentTooltipElement;
+    currentTooltipElement = null;
+    setTimeout(() => {
+      tooltipToRemove.remove();
+    }, 200); // 立即隐藏，200ms后移除元素
+  }
+}
+
 // 初始化应用
 document.addEventListener("DOMContentLoaded", async function () {
   try {
@@ -159,6 +236,24 @@ function initializeEventListeners() {
       const module = button.dataset.module;
       switchModule(module);
     });
+    // 添加鼠标事件监听器以显示快捷键提示
+    button.addEventListener("mouseenter", (e) => {
+      const module = e.target.dataset.module;
+      let shortcut = "";
+      if (module === "vocabulary") {
+        shortcut = "Ctrl + 1";
+      } else if (module === "flashcard") {
+        shortcut = "Ctrl + 2";
+      } else if (module === "dictation") {
+        shortcut = "Ctrl + 3";
+      }
+      if (shortcut) {
+        showTooltip(e.target, `${shortcut}`);
+      }
+    });
+    button.addEventListener("mouseleave", () => {
+      hideTooltip();
+    });
   });
 
   // 汉堡菜单
@@ -191,6 +286,9 @@ function initializeEventListeners() {
 
   // 默写模块事件
   initializeDictationEvents();
+
+  // 全局键盘快捷键
+  document.addEventListener("keydown", handleGlobalKeyboard);
 
   // 点击覆盖层关闭搜索结果
   document.getElementById("search-overlay").addEventListener("click", (e) => {
@@ -258,7 +356,21 @@ function selectSubsection(categoryId, subsectionId) {
   if (selectedItem) {
     selectedItem.classList.add("active");
 
-    // 展开父章节但不折叠其他章节
+    // 折叠所有其他章节
+    document.querySelectorAll(".section-header").forEach((header) => {
+      const otherCategoryId = header.dataset.categoryId;
+      if (otherCategoryId !== categoryId) {
+        header.classList.remove("expanded", "active");
+        const otherSubsectionList = document.querySelector(
+          `[data-category-id="${otherCategoryId}"].subsection-list`
+        );
+        if (otherSubsectionList) {
+          otherSubsectionList.classList.remove("expanded");
+        }
+      }
+    });
+
+    // 展开当前父章节
     const sectionHeader = document.querySelector(
       `[data-category-id="${categoryId}"].section-header`
     );
@@ -378,4 +490,28 @@ function toggleWordRemembered(chinese, english) {
     rememberedWords.add(key);
   }
   saveRememberedWords();
+}
+
+// 处理全局键盘快捷键
+function handleGlobalKeyboard(e) {
+  if (e.ctrlKey) {
+    switch (e.key) {
+      case "1":
+        e.preventDefault();
+        switchModule("vocabulary");
+        break;
+      case "2":
+        e.preventDefault();
+        switchModule("flashcard");
+        break;
+      case "3":
+        e.preventDefault();
+        switchModule("dictation");
+        break;
+    }
+  } else if (e.key === "/") {
+    e.preventDefault(); // 阻止默认的浏览器行为，例如快速查找
+    const globalSearch = document.getElementById("global-search");
+    globalSearch.focus();
+  }
 }

@@ -9,18 +9,40 @@ function initializeFlashcardEvents() {
   // 闪卡点击翻转
   const flashcard = document.getElementById("flashcard");
   flashcard.addEventListener("click", flipCard);
+  flashcard.addEventListener("mouseenter", (e) => {
+    showTooltip(e.currentTarget, "空格键 (翻转)");
+  });
+  flashcard.addEventListener("mouseleave", hideTooltip);
 
   // 导航按钮
   const prevBtn = document.getElementById("prev-card");
   const nextBtn = document.getElementById("next-card");
   prevBtn.addEventListener("click", () => navigateCard(-1));
+  prevBtn.addEventListener("mouseenter", (e) => {
+    showTooltip(e.currentTarget, "左箭头 / A (上一张)");
+  });
+  prevBtn.addEventListener("mouseleave", hideTooltip);
+
   nextBtn.addEventListener("click", () => navigateCard(1));
+  nextBtn.addEventListener("mouseenter", (e) => {
+    showTooltip(e.currentTarget, "右箭头 / D (下一张)");
+  });
+  nextBtn.addEventListener("mouseleave", hideTooltip);
 
   // 掌握程度按钮
   const knowBtn = document.getElementById("know-btn");
   const unknownBtn = document.getElementById("unknown-btn");
   knowBtn.addEventListener("click", () => markCardKnowledge(true));
+  knowBtn.addEventListener("mouseenter", (e) => {
+    showTooltip(e.currentTarget, "1 (认识)");
+  });
+  knowBtn.addEventListener("mouseleave", hideTooltip);
+
   unknownBtn.addEventListener("click", () => markCardKnowledge(false));
+  unknownBtn.addEventListener("mouseenter", (e) => {
+    showTooltip(e.currentTarget, "2 (不认识)");
+  });
+  unknownBtn.addEventListener("mouseleave", hideTooltip);
 
   // 键盘快捷键
   document.addEventListener("keydown", handleFlashcardKeyboard);

@@ -18,19 +18,30 @@ function initializeDictationEvents() {
   // 输入框事件
   const answerInput = document.getElementById("answer-input");
   answerInput.addEventListener("input", handleAnswerInput);
-  answerInput.addEventListener("keydown", handleDictationKeyboard);
 
   // 提交按钮
   const submitBtn = document.getElementById("submit-answer");
   submitBtn.addEventListener("click", submitAnswer);
+  submitBtn.addEventListener("mouseenter", (e) => {
+    showTooltip(e.currentTarget, "Enter (提交)");
+  });
+  submitBtn.addEventListener("mouseleave", hideTooltip);
 
   // 下一题按钮
   const nextBtn = document.getElementById("next-question");
   nextBtn.addEventListener("click", nextQuestion);
+  nextBtn.addEventListener("mouseenter", (e) => {
+    showTooltip(e.currentTarget, "Enter (下一题)");
+  });
+  nextBtn.addEventListener("mouseleave", hideTooltip);
 
   // 显示答案按钮
   const showAnswerBtn = document.getElementById("show-answer");
   showAnswerBtn.addEventListener("click", showAnswer);
+  showAnswerBtn.addEventListener("mouseenter", (e) => {
+    showTooltip(e.currentTarget, "(无)");
+  });
+  showAnswerBtn.addEventListener("mouseleave", hideTooltip);
 
   // 重新开始按钮
   const restartBtn = document.getElementById("restart-dictation");
@@ -43,6 +54,9 @@ function initializeDictationEvents() {
   rulesToggleBtn.addEventListener("click", () => {
     rulesContent.classList.toggle("visible");
   });
+
+  // 将键盘事件监听器添加到 document 对象
+  document.addEventListener("keydown", handleDictationKeyboard);
 }
 
 // 加载默写内容
@@ -138,7 +152,7 @@ function handleDictationKeyboard(e) {
 
     if (!submitBtn.disabled && submitBtn.style.display !== "none") {
       submitAnswer();
-    } else if (nextBtn.style.display !== "none") {
+    } else if (!nextBtn.disabled && nextBtn.style.display !== "none") {
       nextQuestion();
     }
   }

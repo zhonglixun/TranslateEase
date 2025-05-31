@@ -5,10 +5,17 @@ function initializeVocabularyEvents() {
   // 全局切换按钮
   const globalToggle = document.getElementById("global-toggle");
   globalToggle.addEventListener("click", toggleAllEnglish);
+  globalToggle.addEventListener("mouseenter", (e) => {
+    showTooltip(e.currentTarget, "空格键 (显示/隐藏所有英文)");
+  });
+  globalToggle.addEventListener("mouseleave", hideTooltip);
 
   // 词汇搜索
   const vocabSearch = document.getElementById("vocab-search");
   vocabSearch.addEventListener("input", debounce(handleVocabSearch, 300));
+
+  // 键盘快捷键
+  document.addEventListener("keydown", handleVocabularyKeyboard);
 }
 
 // 加载词汇内容
@@ -71,6 +78,18 @@ function createVocabItem(term, index, isRemembered) {
   });
 
   return vocabItem;
+}
+
+// 处理词汇模块键盘快捷键
+function handleVocabularyKeyboard(e) {
+  // 只在词汇模块激活时响应
+  if (currentModule !== "vocabulary") return;
+
+  if (e.key === " ") {
+    // 空格键
+    e.preventDefault();
+    toggleAllEnglish();
+  }
 }
 
 // 切换单个词汇的英文显示
