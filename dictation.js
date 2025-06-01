@@ -50,9 +50,17 @@ function initializeDictationEvents() {
   // 规则说明切换按钮
   const rulesToggleBtn = document.getElementById("rules-toggle");
   const rulesContent = document.getElementById("rules-content");
+  const toggleIcon = rulesToggleBtn.querySelector(".toggle-icon");
 
   rulesToggleBtn.addEventListener("click", () => {
     rulesContent.classList.toggle("visible");
+    if (rulesContent.classList.contains("visible")) {
+      toggleIcon.classList.remove("fa-chevron-left");
+      toggleIcon.classList.add("fa-chevron-down");
+    } else {
+      toggleIcon.classList.remove("fa-chevron-down");
+      toggleIcon.classList.add("fa-chevron-left");
+    }
   });
 
   // 将键盘事件监听器添加到 document 对象
