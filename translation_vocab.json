@@ -165,7 +165,7 @@
             },
             {
               "chinese": "七夕节",
-              "english": "the Qixi Festival; the Double Seventh Festival; the Chinese Valentine’s Day"
+              "english": "the Qixi Festival; the Double Seventh Festival; the Chinese Valentine's Day"
             },
             {
               "chinese": "中秋节",
@@ -205,11 +205,11 @@
             },
             {
               "chinese": "大年三十",
-              "english": "Chinese New Year’s Eve"
+              "english": "Chinese New Year's Eve"
             },
             {
               "chinese": "正月初一",
-              "english": "the ﬁrst day of the lunar new year"
+              "english": "the first day of the lunar new year"
             },
             {
               "chinese": "贴春联",
@@ -241,11 +241,11 @@
             },
             {
               "chinese": "国家法定假日",
-              "english": "offcial national holiday"
+              "english": "official national holiday"
             },
             {
               "chinese": "祭祖宗",
-              "english": "offer sacriﬁces to one’s ancestors"
+              "english": "offer sacriﬁces to one's ancestors"
             },
             {
               "chinese": "扫墓",
@@ -265,7 +265,7 @@
             },
             {
               "chinese": "赏月",
-              "english": "enjoy the moon’s beauty"
+              "english": "enjoy the moon's beauty"
             },
             {
               "chinese": "登高",
@@ -379,7 +379,7 @@
             },
             {
               "chinese": "全鱼",
-              "english": "the whole ﬁsh"
+              "english": "the whole fish"
             },
             {
               "chinese": "汤",
@@ -388,10 +388,6 @@
             {
               "chinese": "蔬菜",
               "english": "vegetables"
-            },
-            {
-              "chinese": "海鲜",
-              "english": "sea food"
             },
             {
               "chinese": "饮料",
@@ -1201,11 +1197,11 @@
             },
             {
               "chinese": "丰富知识",
-              "english": "increase one’s knowledge"
+              "english": "increase one's knowledge"
             },
             {
               "chinese": "拓宽视野",
-              "english": "widen one’s horizons"
+              "english": "widen one's horizons"
             },
             {
               "chinese": "第三产业",
@@ -1493,7 +1489,7 @@
             },
             {
               "chinese": "共赢",
-              "english": "mutual beneﬁt"
+              "english": "mutual benefit"
             },
             {
               "chinese": "人类命运共同体",
@@ -1599,7 +1595,7 @@
             },
             {
               "chinese": "全球金融危机的爆发",
-              "english": "the outbreak of the global ﬁnancial crisis"
+              "english": "the outbreak of the global financial crisis"
             },
             {
               "chinese": "推进经济全球化",
@@ -1785,7 +1781,7 @@
             },
             {
               "chinese": "人工智能",
-              "english": "artiﬁcial intelligence"
+              "english": "artificial intelligence"
             },
             {
               "chinese": "智能产业",
@@ -1825,7 +1821,7 @@
             },
             {
               "chinese": "转基因食品",
-              "english": "genetically modiﬁed food (GMF)"
+              "english": "genetically modified food (GMF)"
             },
             {
               "chinese": "电子商务",
@@ -1923,7 +1919,7 @@
             },
             {
               "chinese": "土地沙漠化",
-              "english": "land desertiﬁcation"
+              "english": "land desertification"
             },
             {
               "chinese": "水土流失",
@@ -2011,7 +2007,7 @@
             },
             {
               "chinese": "提高公众意识",
-              "english": "improve people’s awareness"
+              "english": "improve people's awareness"
             }
           ]
         },
@@ -2065,7 +2061,7 @@
             },
             {
               "chinese": "民生",
-              "english": "people’s livelihood"
+              "english": "people's livelihood"
             },
             {
               "chinese": "食品安全",

@@ -85,6 +85,12 @@ function handleVocabularyKeyboard(e) {
   // 只在词汇模块激活时响应
   if (currentModule !== "vocabulary") return;
 
+  // 检查焦点是否在输入框中
+  const activeElement = document.activeElement;
+  if (activeElement.tagName === 'INPUT' || activeElement.tagName === 'TEXTAREA') {
+    return; // 如果焦点在输入框或文本区域，则不执行快捷键操作
+  }
+
   if (e.key === " ") {
     // 空格键
     e.preventDefault();
