@@ -4,7 +4,7 @@ TranslateEase 是一个用于背诵四六级翻译词汇的项目。同时适配
 
 ## 如何运行
 
-- 直接在 release 中下载 setup.exe 安装即可。
+- 直接在 release 中下载对应文件安装即可。
 
 ## 功能
 
