@@ -6,6 +6,10 @@ let isDictationChinese = false;
 // 音频对象
 const successAudio = new Audio("audio/success.wav");
 const errorAudio = new Audio("audio/error.mp3");
+
+// 预加载音频
+successAudio.load();
+errorAudio.load();
 errorAudio.volume = 1.0;
 errorAudio.playbackRate = 1.5; // 设置播放速度为1.5倍，可以根据需要调整
 
