@@ -4,7 +4,10 @@ TranslateEase 是一个用于背诵四六级翻译词汇的项目。同时适配
 
 ## 如何运行
 
-- 直接在 release 中下载对应文件安装即可。
+安装 Node.js 22 或更高版本后，在项目目录执行 `npm ci`，然后执行 `npm start`。
+
+在 Windows 上制作安装包需要 Inno Setup 6（默认安装路径）。运行 `npm run build`，
+安装包输出到 `dist`。应用只打包运行所需的文件，不包含项目文档和预览图。
 
 ## 功能
 

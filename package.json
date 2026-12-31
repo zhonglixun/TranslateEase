@@ -1,33 +1,49 @@
 {
   "name": "TranslateEase",
-  "version": "1.3.2",
-  "description": "",
+  "version": "1.3.3",
+  "description": "四六级翻译词汇学习",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "package": "cross-env ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ electron-packager . --overwrite --asar --platform=win32 --arch=x64 --icon=icon.ico --prune=true --out=release-builds --version-string.CompanyName=CE --version-string.FileDescription=CE --version-string.ProductName=\"TranslateEase\" --electron-version=28.0.0",
-    "build": "electron-builder --win --publish never"
+    "package": "electron-builder --win --x64 --dir --publish never",
+    "build": "npm run package && npm run setup",
+    "setup": "node check-package.cjs && \"%ProgramFiles(x86)%\\Inno Setup 6\\ISCC.exe\" /Qp /DAppVersion=%npm_package_version% setup.iss",
+    "portable": "electron-builder --win portable --x64 --publish never"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "devDependencies": {
+    "@electron/asar": "^3.4.1",
     "@electron/packager": "^18.3.6",
     "cross-env": "^7.0.3",
     "electron": "^36.3.1",
     "electron-builder": "^24.9.1"
   },
   "build": {
-    "nsis": {
-      "unicode": true
-    },
+    "publish": null,
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "styles.css",
+      "app.js",
+      "vocabulary.js",
+      "flashcard.js",
+      "dictation.js",
+      "icon.ico",
+      "translation_vocab.json",
+      "structure_overview.json",
+      "audio/error.mp3",
+      "audio/success.wav",
+      "fontawesome-free-6.7.2-web/css/all.min.css",
+      "fontawesome-free-6.7.2-web/webfonts/fa-*.woff2",
+      "fontawesome-free-6.7.2-web/webfonts/fa-*.ttf",
+      "fontawesome-free-6.7.2-web/LICENSE.txt",
+      "LICENSE"
+    ],
     "win": {
-      "target": [
-        "nsis",
-        "portable"
-      ],
-      "icon": "icon.ico",
-      "artifactName": "${productName}Setup.${version}.${ext}"
+      "icon": "icon.ico"
     },
     "portable": {
       "artifactName": "${productName}.${version}.${ext}"
